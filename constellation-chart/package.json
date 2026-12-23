@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/sora-constellation-chart",
+  "version": "0.1.0",
+  "description": "Original fictional constellation drawing manga UI with coordinate export.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "constellation-chart.css",
+    "constellation-chart.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/sora-observatory-ui.git",
+    "directory": "constellation-chart"
+  }
+}
