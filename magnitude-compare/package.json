@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/sora-magnitude-compare",
+  "version": "0.1.0",
+  "description": "Compare invented magnitude values using relative flux and proportional disk areas. Swap, equalize and restore values. No real observations.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "magnitude-compare.css",
+    "magnitude-compare.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/sora-observatory-ui.git",
+    "directory": "magnitude-compare"
+  }
+}
