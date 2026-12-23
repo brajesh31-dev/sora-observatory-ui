@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/sora-orbit-model",
+  "version": "0.1.0",
+  "description": "Original manga orrery with actual elapsed time and model geometry.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "orbit-model.css",
+    "orbit-model.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/sora-observatory-ui.git",
+    "directory": "orbit-model"
+  }
+}
