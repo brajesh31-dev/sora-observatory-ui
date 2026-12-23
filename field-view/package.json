@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/sora-field-view",
+  "version": "0.1.0",
+  "description": "Calculate model horizontal and vertical field angles; use the same geometry to highlight fictional chart points. This is a geometry exercise, not guidance for using optical equipment.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "field-view.css",
+    "field-view.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/sora-observatory-ui.git",
+    "directory": "field-view"
+  }
+}
