@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/sora-observation-book",
+  "version": "0.1.0",
+  "description": "Original illustrated local observing journal with edit, filter, undo and JSON export.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "observation-book.css",
+    "observation-book.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/sora-observatory-ui.git",
+    "directory": "observation-book"
+  }
+}
