@@ -1,0 +1,32 @@
+{
+  "name": "@brajesh31-dev/sora-observatory-ui",
+  "version": "0.1.0",
+  "description": "Six original observatory manga UI chapters with local fictional astronomy models and notes.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "gallery.css",
+    "gallery.js",
+    "README.md",
+    "DESIGN.md",
+    "LICENSE",
+    "art",
+    "constellation-chart",
+    "orbit-model",
+    "moon-phases",
+    "field-view",
+    "magnitude-compare",
+    "observation-book"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/sora-observatory-ui.git"
+  },
+  "keywords": [
+    "anime",
+    "manga",
+    "observatory",
+    "geometry",
+    "ui"
+  ]
+}
