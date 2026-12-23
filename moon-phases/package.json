@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/sora-moon-phases",
+  "version": "0.1.0",
+  "description": "Original manga normalized moon phase illustration with geometric vector terminator.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "moon-phases.css",
+    "moon-phases.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/sora-observatory-ui.git",
+    "directory": "moon-phases"
+  }
+}
