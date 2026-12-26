@@ -1,0 +1,48 @@
+{
+  "slug": "field-view",
+  "event": "sora-frame-change",
+  "targetId": "finder",
+  "bubbles": true,
+  "composed": false,
+  "cancelable": false,
+  "initial": {
+    "horizontal": 22.619864948040426,
+    "vertical": 15.18928673718289,
+    "visible": 3
+  },
+  "steps": [
+    {
+      "action": "press",
+      "selector": "#width",
+      "expect": {
+        "horizontal": 33.39848846798724,
+        "vertical": 15.18928673718289,
+        "visible": 3
+      },
+      "value": "End"
+    },
+    {
+      "action": "press",
+      "selector": "#focal",
+      "expect": {
+        "horizontal": 48.45549063590834,
+        "vertical": 22.619864948040426,
+        "visible": 5
+      },
+      "value": "Home"
+    },
+    {
+      "action": "click",
+      "selector": "#reset",
+      "expect": {
+        "horizontal": 22.619864948040426,
+        "vertical": 15.18928673718289,
+        "visible": 3
+      }
+    }
+  ],
+  "toleranceFields": [
+    "horizontal",
+    "vertical"
+  ]
+}
