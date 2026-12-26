@@ -1,0 +1,56 @@
+{
+  "slug": "moon-phases",
+  "event": "sora-phase-change",
+  "targetId": "folio",
+  "bubbles": true,
+  "composed": false,
+  "cancelable": false,
+  "initial": {
+    "phase": 0.25,
+    "illuminatedFraction": 0.49999999999999994,
+    "label": "First quarter"
+  },
+  "steps": [
+    {
+      "action": "press",
+      "selector": "#phase",
+      "expect": {
+        "phase": 0.0,
+        "illuminatedFraction": 0.0,
+        "label": "New moon"
+      },
+      "value": "Home"
+    },
+    {
+      "action": "click",
+      "selector": "#presets button:nth-of-type(5)",
+      "expect": {
+        "phase": 0.5,
+        "illuminatedFraction": 1.0,
+        "label": "Full moon"
+      }
+    },
+    {
+      "action": "press",
+      "selector": "#phase",
+      "expect": {
+        "phase": 1.0,
+        "illuminatedFraction": 0.0,
+        "label": "New moon"
+      },
+      "value": "End"
+    },
+    {
+      "action": "click",
+      "selector": "#reset",
+      "expect": {
+        "phase": 0.25,
+        "illuminatedFraction": 0.49999999999999994,
+        "label": "First quarter"
+      }
+    }
+  ],
+  "toleranceFields": [
+    "illuminatedFraction"
+  ]
+}
