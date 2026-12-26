@@ -1,0 +1,28 @@
+name: Documentation correction
+description: Correct an existing source/model/API/availability claim.
+title: "[Docs]: "
+body:
+  - type: input
+    id: path
+    attributes:
+      label: Exact existing document and revision
+    validations:
+      required: true
+  - type: textarea
+    id: issue
+    attributes:
+      label: Incorrect or missing information and evidence
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: Accurate correction
+      description: Preserve six model controls and source/art. Distinguish fictional educational models from astronomical/instrument facts and local/Pages/code-only availability.
+    validations:
+      required: true
+  - type: textarea
+    id: verification
+    attributes:
+      label: Actual source path, link or test evidence
+      description: No private journal entries, real locations or protected media.
