@@ -1,0 +1,121 @@
+{
+  "version": "0.1.0",
+  "reviewedSourceCommit": "701862c0951a40bf1297b79ac158c528d2665636",
+  "controls": [
+    {
+      "slug": "constellation-chart",
+      "name": "Star Thread",
+      "description": "Original fictional constellation drawing manga UI with coordinate export.",
+      "files": [
+        {
+          "path": "constellation-chart/constellation-chart.js",
+          "sha256": "4aec690d4fb9d691cfb83419c7479bbf9e2dcd4d1f5d3ca170fa590817d18b5a"
+        },
+        {
+          "path": "constellation-chart/constellation-chart.css",
+          "sha256": "216b3110f4626e28f0f04d336dac3073f0ce8bd51a9ae128921e064a22a4061b"
+        },
+        {
+          "path": "types/constellation-chart.d.ts",
+          "sha256": "17aa2bddb2984a3e412e51a1dfcb522fe569b96b648c9faba7de00760b7fc289"
+        }
+      ]
+    },
+    {
+      "slug": "orbit-model",
+      "name": "Orrery Desk",
+      "description": "Original manga orrery with actual elapsed time and model geometry.",
+      "files": [
+        {
+          "path": "orbit-model/orbit-model.js",
+          "sha256": "cd9f4f2b72a23e76fbbc1d1a9d00f331d7050b69b94dda3f32804ddf8805291b"
+        },
+        {
+          "path": "orbit-model/orbit-model.css",
+          "sha256": "df040026c8d50159f3c1313660704fe7281ad11f1998e8e7527c79e957e16c5a"
+        },
+        {
+          "path": "types/orbit-model.d.ts",
+          "sha256": "d8e18d68bfbb4841f29721c74b9ed0059f2d20e5031f2f76514279ddc63a227f"
+        }
+      ]
+    },
+    {
+      "slug": "moon-phases",
+      "name": "Moon Folio",
+      "description": "Original manga normalized moon phase illustration with geometric vector terminator.",
+      "files": [
+        {
+          "path": "moon-phases/moon-phases.js",
+          "sha256": "3654eec4434425f566ca5aa21294644a2423f0293ebc5355db4ff187928b61a8"
+        },
+        {
+          "path": "moon-phases/moon-phases.css",
+          "sha256": "68150c31c80d93a052a14a788133568d83137190f239d162fe77d81a7c66fb8b"
+        },
+        {
+          "path": "types/moon-phases.d.ts",
+          "sha256": "399d5ecbea73613fe07d6221c488e4ff08b2d24ae55ddc2b983dff2f10442375"
+        }
+      ]
+    },
+    {
+      "slug": "field-view",
+      "name": "Frame Finder",
+      "description": "Calculate model horizontal and vertical field angles; use the same geometry to highlight fictional chart points. This is a geometry exercise, not guidance for using optical equipment.",
+      "files": [
+        {
+          "path": "field-view/field-view.js",
+          "sha256": "22a5c445dfa0ad7f87d454cd9b3b0e36d6edcd13f74f4f696a73d3f4d09330f1"
+        },
+        {
+          "path": "field-view/field-view.css",
+          "sha256": "e0baa4d0d0b977d681b962e42a5b92c2706f5ee10957b2a072dd1e5ebee12fa7"
+        },
+        {
+          "path": "types/field-view.d.ts",
+          "sha256": "def0d4a14248e4c49960aad25d0e16d97e3a95a730006973867aec0a2a4a7234"
+        }
+      ]
+    },
+    {
+      "slug": "magnitude-compare",
+      "name": "Light Balance",
+      "description": "Compare invented magnitude values using relative flux and proportional disk areas. Swap, equalize and restore values. No real observations.",
+      "files": [
+        {
+          "path": "magnitude-compare/magnitude-compare.js",
+          "sha256": "4b9bdc4fec1a945bc843ccab9715c76c5b197579e787cadb9beb8844b786c484"
+        },
+        {
+          "path": "magnitude-compare/magnitude-compare.css",
+          "sha256": "6440f9f152308e00ca639dda0dc189c427af8b276bf69935ec00def972617671"
+        },
+        {
+          "path": "types/magnitude-compare.d.ts",
+          "sha256": "264719b302c7ea632084e59e2aac225c223b9fba33ebbc396ea53bef1d52d5df"
+        }
+      ]
+    },
+    {
+      "slug": "observation-book",
+      "name": "Night Ledger",
+      "description": "Original illustrated local observing journal with edit, filter, undo and JSON export.",
+      "files": [
+        {
+          "path": "observation-book/observation-book.js",
+          "sha256": "e6cab094d3c8cc557ba90b35f628cc89df32a98221cfe74a1c2f8d3172d4b0f0"
+        },
+        {
+          "path": "observation-book/observation-book.css",
+          "sha256": "31481cea1c3ad00fa6728af91211bea789c92941cc493b05f73aaee4e0d75878"
+        },
+        {
+          "path": "types/observation-book.d.ts",
+          "sha256": "b6b588f89c6876dbe42b444bbdf86544a6db2851b3dfad0ab81d23d1e9bfa218"
+        }
+      ]
+    }
+  ],
+  "held": {}
+}
