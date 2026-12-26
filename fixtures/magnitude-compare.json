@@ -1,0 +1,45 @@
+{
+  "slug": "magnitude-compare",
+  "event": "sora-magnitude-change",
+  "targetId": "balance",
+  "bubbles": true,
+  "composed": false,
+  "cancelable": false,
+  "initial": {
+    "a": 1,
+    "b": 3.5,
+    "ratio": 10.0
+  },
+  "steps": [
+    {
+      "action": "click",
+      "selector": "#swap",
+      "expect": {
+        "a": 3.5,
+        "b": 1,
+        "ratio": 0.1
+      }
+    },
+    {
+      "action": "click",
+      "selector": "#equal",
+      "expect": {
+        "a": 3.5,
+        "b": 3.5,
+        "ratio": 1.0
+      }
+    },
+    {
+      "action": "click",
+      "selector": "#reset",
+      "expect": {
+        "a": 1,
+        "b": 3.5,
+        "ratio": 10.0
+      }
+    }
+  ],
+  "toleranceFields": [
+    "ratio"
+  ]
+}
