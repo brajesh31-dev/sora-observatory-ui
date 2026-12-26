@@ -1,0 +1,54 @@
+{
+  "slug": "observation-book",
+  "event": "sora-ledger-change",
+  "targetId": "ledger",
+  "bubbles": true,
+  "composed": false,
+  "cancelable": false,
+  "initial": {
+    "count": 2
+  },
+  "steps": [
+    {
+      "action": "fill",
+      "selector": "#search",
+      "expect": {
+        "count": 2
+      },
+      "value": "cloud"
+    },
+    {
+      "action": "click",
+      "selector": "button[aria-label=\"Remove page 2\"]",
+      "expect": {
+        "count": 1
+      }
+    },
+    {
+      "action": "click",
+      "selector": "#undo",
+      "expect": {
+        "count": 2
+      }
+    },
+    {
+      "action": "fill",
+      "selector": "#title",
+      "expect": null,
+      "value": "Model note"
+    },
+    {
+      "action": "fill",
+      "selector": "#note",
+      "expect": null,
+      "value": "An illustrative geometry observation."
+    },
+    {
+      "action": "click",
+      "selector": "#save",
+      "expect": {
+        "count": 3
+      }
+    }
+  ]
+}
