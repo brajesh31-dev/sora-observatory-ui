@@ -1,0 +1,82 @@
+{
+  "slug": "orbit-model",
+  "event": "sora-orbit-change",
+  "targetId": "orrery",
+  "bubbles": true,
+  "composed": false,
+  "cancelable": false,
+  "initial": {
+    "phase": 0,
+    "loops": 0,
+    "period": 8,
+    "shape": "ellipse",
+    "running": false
+  },
+  "steps": [
+    {
+      "action": "select",
+      "selector": "#shape",
+      "expect": {
+        "phase": 0,
+        "loops": 0,
+        "period": 8,
+        "shape": "circle",
+        "running": false
+      },
+      "value": "circle"
+    },
+    {
+      "action": "press",
+      "selector": "#period",
+      "expect": {
+        "phase": 0,
+        "loops": 0,
+        "period": 9,
+        "shape": "circle",
+        "running": false
+      },
+      "value": "ArrowRight"
+    },
+    {
+      "action": "press",
+      "selector": "#phase",
+      "expect": {
+        "phase": 1,
+        "loops": 0,
+        "period": 9,
+        "shape": "circle",
+        "running": false
+      },
+      "value": "End",
+      "priorEvents": [
+        {
+          "phase": 0,
+          "loops": 0,
+          "period": 9,
+          "shape": "circle",
+          "running": false
+        }
+      ]
+    },
+    {
+      "action": "click",
+      "selector": "#reset",
+      "expect": {
+        "phase": 0,
+        "loops": 0,
+        "period": 8,
+        "shape": "ellipse",
+        "running": false
+      },
+      "priorEvents": [
+        {
+          "phase": 1,
+          "loops": 0,
+          "period": 9,
+          "shape": "circle",
+          "running": false
+        }
+      ]
+    }
+  ]
+}
