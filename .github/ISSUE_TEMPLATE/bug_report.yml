@@ -1,0 +1,42 @@
+name: Existing observatory model defect
+description: Report an actual reproducible UI/model concern in the six existing chapters.
+title: "[Bug]: "
+body:
+  - type: input
+    id: path
+    attributes:
+      label: Existing chapter and exact route/path
+    validations:
+      required: true
+  - type: input
+    id: revision
+    attributes:
+      label: Source commit or Pages run
+    validations:
+      required: true
+  - type: textarea
+    id: state
+    attributes:
+      label: Actual model state and expected behavior
+      description: Illustrative model only, not real astronomy or field instrument guidance.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Synthetic reproduction
+      description: Browser, width, input, motion preference, standalone or gallery.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Safe actual evidence or test limitations
+      description: No real location, private journal, dates, credentials or measured sky data.
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Reporting safety
+      options:
+        - label: I omitted private details and am not publicly disclosing a vulnerability.
+          required: true
