@@ -1,0 +1,54 @@
+{
+  "slug": "constellation-chart",
+  "event": "sora-chart-change",
+  "targetId": "chart",
+  "bubbles": true,
+  "composed": false,
+  "cancelable": false,
+  "initial": {
+    "stars": []
+  },
+  "steps": [
+    {
+      "action": "click",
+      "selector": "button[aria-label=\"Star A\"]",
+      "expect": {
+        "stars": [
+          "A"
+        ]
+      }
+    },
+    {
+      "action": "press",
+      "selector": "button[aria-label=\"Star D\"]",
+      "expect": {
+        "stars": [
+          "A",
+          "D"
+        ]
+      },
+      "value": "Space"
+    },
+    {
+      "action": "click",
+      "selector": "button[aria-label=\"Star A\"]",
+      "expect": null
+    },
+    {
+      "action": "click",
+      "selector": "#undo",
+      "expect": {
+        "stars": [
+          "A"
+        ]
+      }
+    },
+    {
+      "action": "click",
+      "selector": "#clear",
+      "expect": {
+        "stars": []
+      }
+    }
+  ]
+}
