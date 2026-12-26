@@ -17,3 +17,7 @@ Constellation JSON contains invented pixel coordinates and title, not real sky d
 5. Verify actual authorized release metadata, checksums and downloadable artifacts before claiming publication. Public npm actual submission deferred, planned names not availability.
 
 No workflow, source package manifest or registry mutation authorized by this document itself. See [testing](testing.md), [governance](governance.md), [license](../LICENSE).
+
+## Verified preview outcome
+
+The exact reviewed commit `4100f27324eb8e13c4e8690d1e3c87e7bc49a6d5` passed all required hosted gates, then [publication workflow](https://github.com/brajesh31-dev/sora-observatory-ui/actions/runs/51978236205) passed all eight jobs. Seven public code-only GitHub Packages and seven named prereleases were checked, each with exact attachment hashes and sizes. See [distribution](DISTRIBUTION.md) and [archive inventory](STAGING-INVENTORY.md). Fourteen public npm archives remain prepared, not submitted. Original fictional models and artwork remain unchanged.
