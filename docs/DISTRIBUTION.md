@@ -8,14 +8,14 @@ The controls are fictional educational geometry and local journal tools, not a r
 
 ## Exact preview scope
 
-| Destination | Scope | Candidate count |
+| Destination | Scope | Archive count |
 |---|---|---:|
 | GitHub Packages | @brajesh31-dev | 7 |
 | Named preview releases | This repository | 7 |
 | Personal npm, stage-ready only | @brajesh31 | 7 |
 | Organization npm, stage-ready only | @brajesh31-dev | 7 |
 
-The intended version is 0.1.0. Confirm exact versions and scope visibility before installing. GitHub Packages and the public npm registry are distinct even for identical scope names. Public npm submissions remain deferred.
+Version 0.1.0 was verified public on GitHub Packages only. Confirm exact versions and scope visibility before installing. GitHub Packages and the public npm registry are distinct even for identical scope names. Public npm submissions remain deferred.
 
 | Component and source guide | Umbrella subpath | Individual GitHub Packages install |
 |---|---|---|
@@ -63,3 +63,7 @@ Public npm release is distinct from this GitHub-only workflow. The owner request
 ## Privacy and responsible use
 
 Journal data is local user text; exports contain notes and chart values, not externally verified astronomical observations. Use fictional values or authorized source data only. Review exports before sharing and avoid sensitive identifying details. [Security](../SECURITY.md) · [Privacy](privacy.md) · [Integration](integration.md) · [Testing](testing.md) · [Governance](governance.md). Original software and event declarations retain MIT notices; this archive does not relicense separate artwork, media, or third-party data. Hash checks establish byte identity, not real-world correctness.
+
+## Verified publication
+
+Exact source commit `4100f27324eb8e13c4e8690d1e3c87e7bc49a6d5` passed all four hosted gates. Seven public GitHub Packages and seven separately named prereleases were verified, all 21 archive/evidence/checksum attachments matching local size and SHA-256. [Publication run](https://github.com/brajesh31-dev/sora-observatory-ui/actions/runs/51978236205) completed all eight jobs. [Durable archive inventory](STAGING-INVENTORY.md) records 21 exact archives including fourteen unsubmitted public npm artifacts. Seven live canonical sitemap routes verified; direct CDN bytes remain unverified due network policy.
