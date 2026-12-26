@@ -120,3 +120,7 @@ Existing MIT original code notice [LICENSE](LICENSE) retains attribution. Origin
 ## Installable original-code previews
 
 See the [distribution guide](docs/DISTRIBUTION.md) for all six individual install commands, umbrella entry points, exact archive verification and explicit public npm staging deferral. The original illustrated fictional-observatory gallery remains separate. Public availability is asserted only after verification.
+
+### Verified v0.1.0 original-code distribution
+
+Six original fictional-observatory controls and their umbrella are now verified public through GitHub Packages. [Seven named prereleases](https://github.com/brajesh31-dev/sora-observatory-ui/releases) have all 21 attachments verified. [Publication run](https://github.com/brajesh31-dev/sora-observatory-ui/actions/runs/51978236205) · [Durable archive inventory](docs/STAGING-INVENTORY.md) · [Distribution guide](docs/DISTRIBUTION.md). Fourteen public npm archives remain stage-ready only, none submitted. Original source and artwork remain unchanged; CDN byte verification remains unverified.
